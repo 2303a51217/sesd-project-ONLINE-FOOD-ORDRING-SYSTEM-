@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout - Online Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Checkout</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+  <div class="container">
+    <h2>Confirm Your Payment</h2>
+    <form id="checkoutForm">
+      <label>Choose Payment Method:</label>
+      <select id="paymentMethod" required>
+        <option value="">Select</option>
+        <option value="UPI">UPI</option>
+        <option value="Card">Card</option>
+        <option value="COD">Cash on Delivery</option>
+      </select>
+      <br><br>
+      <button type="submit" class="checkout">Confirm Order</button>
+    </form>
+  </div>
+  <footer>© 2025 Online Food Ordering | Mini Project</footer>
+</body>
+</html>
